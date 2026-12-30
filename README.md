@@ -49,14 +49,14 @@ The main dashboard displaying incident overview, priorities and potential SLA br
 ### 2. Incident Analysis
 Illustrative SLA risk assessment with contributing factors behind the risk score.
 
-![Incident Analysis](screenshots/incident-analysis.png)
+![Incident Analysis](ss/incident-analysis.png)
 
 ### 3. Recovery Center
 Recommended recovery actions and the human approval workflow.
 
-![Recovery Center](screenshots/recovery-center.png)
+![Recovery Center](ss/recovery-center.png)
 
 ### 4. Performance Analytics
 Incident trends, intervention history and audit tracking.
 
-![Performance Analytics](screenshots/performance-analytics.png)
+![Performance Analytics](ss/performance-analytics.png)
