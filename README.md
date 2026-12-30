@@ -44,7 +44,7 @@ These limits should be stated accurately in the hackathon video. The project is 
 ### 1. Risk Command Center
 The main dashboard displaying incident overview, priorities and potential SLA breach risks.
 
-![Risk Command Center](screenshots/dashboard.png)
+![Risk Command Center](ss/dashboard.png)
 
 ### 2. Incident Analysis
 Illustrative SLA risk assessment with contributing factors behind the risk score.
