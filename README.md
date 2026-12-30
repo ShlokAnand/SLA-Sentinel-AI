@@ -38,3 +38,25 @@ A local, browser-based demonstration of the Ctrl Shift Defeat hackathon concept:
 - Weekly chart values are illustrative, not measured results.
 
 These limits should be stated accurately in the hackathon video. The project is a functional concept prototype, not a production deployment.
+
+## Project Screenshots
+
+### 1. Risk Command Center
+The main dashboard displaying incident overview, priorities and potential SLA breach risks.
+
+![Risk Command Center](screenshots/dashboard.png)
+
+### 2. Incident Analysis
+Illustrative SLA risk assessment with contributing factors behind the risk score.
+
+![Incident Analysis](screenshots/incident-analysis.png)
+
+### 3. Recovery Center
+Recommended recovery actions and the human approval workflow.
+
+![Recovery Center](screenshots/recovery-center.png)
+
+### 4. Performance Analytics
+Incident trends, intervention history and audit tracking.
+
+![Performance Analytics](screenshots/performance-analytics.png)
